@@ -26,10 +26,6 @@
             tapping-term-ms = <200>;
             bindings = <&kp LSHIFT>, <&kp CAPSLOCK>;
         };
-
-        mt: mod_tap {
-          tapping-term-ms = <250>;
-        };
     };
 
     combos {
@@ -76,18 +72,18 @@
         nav {
             display-name = "NAV";
             bindings = <
-//    ┌─────┬────────────────┬─────┬─────┬─────┬─────┐                                         ┌──────────┬──────────┬──────────┬──────────┬──────────┬─────┐
-//    │     │       1        │  2  │  3  │  4  │  9  │                                         │ bt_sel 0 │ bt_sel 1 │ bt_sel 2 │ bt_sel 3 │ bt_sel 4 │     │
-//    ├─────┼────────────────┼─────┼─────┼─────┼─────┤                                         ├──────────┼──────────┼──────────┼──────────┼──────────┼─────┤
-//    │     │       5        │  6  │  7  │  8  │  0  │                                         │   left   │   down   │    up    │   rght   │   rctl   │     │
-//    ├─────┼────────────────┼─────┼─────┼─────┼─────┤                                         ├──────────┼──────────┼──────────┼──────────┼──────────┼─────┤
-//    │     │ &studio_unlock │     │     │     │     │                                         │  bt_clr  │          │          │          │          │     │
-//    └─────┴────────────────┴─────┴─────┴─────┴─────┼──────┬─────┬─────┐   ┌─────┬─────┬──────┼──────────┴──────────┴──────────┴──────────┴──────────┴─────┘
-//                                                   │ lgui │     │ spc │   │ ent │     │ ralt │
-//                                                   └──────┴─────┴─────┘   └─────┴─────┴──────┘
-  &trans   &none           &kp N1   &kp N2   &kp N3   &none                                                                     &bt BT_SEL 0   &bt BT_SEL 1   &bt BT_SEL 2   &bt BT_SEL 3   &bt BT_SEL 4   &trans
-  &trans   &none           &kp N4   &kp N5   &kp N6   &kp N0                                                                     &kp LEFT       &kp DOWN       &kp UP         &kp RIGHT      &kp RCTRL      &trans
-  &trans   &studio_unlock   &kp N7    &kp N8    &kp N9    &none                                                                      &bt BT_CLR     &none          &none          &none          &none          &trans
+//    ┌─────┬────────────────┬───┬───┬───┬─────┐                                         ┌──────────┬──────────┬──────────┬──────────┬──────────┬─────┐
+//    │     │                │ 1 │ 2 │ 3 │     │                                         │ bt_sel 0 │ bt_sel 1 │ bt_sel 2 │ bt_sel 3 │ bt_sel 4 │     │
+//    ├─────┼────────────────┼───┼───┼───┼─────┤                                         ├──────────┼──────────┼──────────┼──────────┼──────────┼─────┤
+//    │     │                │ 4 │ 5 │ 6 │  0  │                                         │   left   │   down   │    up    │   rght   │   rctl   │     │
+//    ├─────┼────────────────┼───┼───┼───┼─────┤                                         ├──────────┼──────────┼──────────┼──────────┼──────────┼─────┤
+//    │     │ &studio_unlock │ 7 │ 8 │ 9 │     │                                         │  bt_clr  │          │          │          │          │     │
+//    └─────┴────────────────┴───┴───┴───┴─────┼──────┬─────┬─────┐   ┌─────┬─────┬──────┼──────────┴──────────┴──────────┴──────────┴──────────┴─────┘
+//                                             │ lgui │     │ spc │   │ ent │     │ ralt │
+//                                             └──────┴─────┴─────┘   └─────┴─────┴──────┘
+  &trans   &none            &kp N1   &kp N2   &kp N3   &none                                                                      &bt BT_SEL 0   &bt BT_SEL 1   &bt BT_SEL 2   &bt BT_SEL 3   &bt BT_SEL 4   &trans
+  &trans   &none            &kp N4   &kp N5   &kp N6   &kp N0                                                                     &kp LEFT       &kp DOWN       &kp UP         &kp RIGHT      &kp RCTRL      &trans
+  &trans   &studio_unlock   &kp N7   &kp N8   &kp N9   &none                                                                      &bt BT_CLR     &none          &none          &none          &none          &trans
                                                                 &kp LGUI   &trans   &kp SPACE       &kp RET   &trans   &kp RALT
             >;
         };
