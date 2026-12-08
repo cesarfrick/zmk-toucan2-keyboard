@@ -11,7 +11,7 @@
 
 ## Custom setup
 
-This configuration has been set to work on Mac with Spanish Latin America setup. This means that the distribution, although it will mostly match the QWERTY setup for English, it has been arranged thinking in Spanish first, and English later, which will be more noticeably in the SYM layer.
+This configuration has been set to work on Mac with Spanish Latin America setup. This means that the distribution, although it will mostly match the QWERTY setup for English, has been arranged thinking in Spanish first, and English later, which will be more noticeably in the SYM layer.
 
 ## License
 
