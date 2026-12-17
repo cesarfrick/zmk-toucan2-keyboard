@@ -110,19 +110,19 @@
         adj {
             display-name = "ADJ";
             bindings = <
-//    ┌─────┬─────┬────┬────┬────┬─────┐                                             ┌────────┬──────────┬──────────┬──────────┬──────────┬──────────┐
-//    │     │     │ f7 │ f8 │ f9 │ f12 │                                             │        │   mute   │   volu   │   vold   │          │          │
-//    ├─────┼─────┼────┼────┼────┼─────┤                                             ├────────┼──────────┼──────────┼──────────┼──────────┼──────────┤
-//    │     │     │ f4 │ f5 │ f6 │ f11 │                                             │  prev  │    rw    │   play   │    ff    │   next   │    cc    │
-//    ├─────┼─────┼────┼────┼────┼─────┤                                             ├────────┼──────────┼──────────┼──────────┼──────────┼──────────┤
-//    │     │     │ f1 │ f2 │ f3 │ f10 │                                             │ bt_clr │ bt_sel 0 │ bt_sel 1 │ bt_sel 2 │ bt_sel 3 │ bt_sel 4 │
-//    └─────┴─────┴────┴────┴────┴─────┼──────┬────────┬─────┐   ┌─────┬──────┬──────┼────────┴──────────┴──────────┴──────────┴──────────┴──────────┘
-//                                     │ lgui │ mo NAV │ spc │   │ ent │ mo 2 │ ralt │
-//                                     └──────┴────────┴─────┘   └─────┴──────┴──────┘
-  &trans   &trans   &kp F7   &kp F8   &kp F9   &kp F12                                                                     &trans       &kp K_MUTE     &kp K_VOL_UP       &kp K_VOL_DN   &trans         &trans
-  &trans   &trans   &kp F4   &kp F5   &kp F6   &kp F11                                                                     &kp K_PREV   &kp C_RW       &kp C_PLAY_PAUSE   &kp C_FF       &kp K_NEXT     &kp C_CAPTIONS
-  &trans   &trans   &kp F1   &kp F2   &kp F3   &kp F10                                                                     &bt BT_CLR   &bt BT_SEL 0   &bt BT_SEL 1       &bt BT_SEL 2   &bt BT_SEL 3   &bt BT_SEL 4
-                                                         &kp LGUI   &mo NAV   &kp SPACE       &kp RET   &mo 2   &kp RALT
+//    ┌─────┬────────┬────┬────┬────┬─────┐                                             ┌──────┬──────────┬──────────┬──────────┬──────────┬──────────┐
+//    │     │ bt_clr │ f7 │ f8 │ f9 │ f12 │                                             │      │   vold   │   volu   │   mute   │          │          │
+//    ├─────┼────────┼────┼────┼────┼─────┤                                             ├──────┼──────────┼──────────┼──────────┼──────────┼──────────┤
+//    │     │        │ f4 │ f5 │ f6 │ f11 │                                             │ prev │    rw    │   play   │    ff    │   next   │    cc    │
+//    ├─────┼────────┼────┼────┼────┼─────┤                                             ├──────┼──────────┼──────────┼──────────┼──────────┼──────────┤
+//    │     │        │ f1 │ f2 │ f3 │ f10 │                                             │      │ bt_sel 0 │ bt_sel 1 │ bt_sel 2 │ bt_sel 3 │ bt_sel 4 │
+//    └─────┴────────┴────┴────┴────┴─────┼──────┬────────┬─────┐   ┌─────┬──────┬──────┼──────┴──────────┴──────────┴──────────┴──────────┴──────────┘
+//                                        │ lgui │ mo NAV │ spc │   │ ent │ mo 2 │ ralt │
+//                                        └──────┴────────┴─────┘   └─────┴──────┴──────┘
+  &trans   &bt BT_CLR   &kp F7   &kp F8   &kp F9   &kp F12                                                                     &none        &kp K_VOL_DN   &kp K_VOL_UP       &kp K_MUTE     &none          &none
+  &trans   &none        &kp F4   &kp F5   &kp F6   &kp F11                                                                     &kp K_PREV   &kp C_RW       &kp C_PLAY_PAUSE   &kp C_FF       &kp K_NEXT     &kp C_CAPTIONS
+  &trans   &none        &kp F1   &kp F2   &kp F3   &kp F10                                                                     &none        &bt BT_SEL 0   &bt BT_SEL 1       &bt BT_SEL 2   &bt BT_SEL 3   &bt BT_SEL 4
+                                                             &kp LGUI   &mo NAV   &kp SPACE       &kp RET   &mo 2   &kp RALT
             >;
         };
 
